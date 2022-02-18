@@ -24,7 +24,8 @@ The prerequisites to follow this manual are:
     to have PostgreSQL database server installed and configured (or an alternative relational database server)
 
 
-# This developer manual is intended for programmers wishing to customize or extend the Re3gistry 2 software. Programmers wishing to extend or customize the Re3gistry 2 software are expected to know and understand Java as well as object oriented design principles. The understanding of HTML, JS and rest services is also required.
+# This developer manual 
+is intended for programmers wishing to customize or extend the Re3gistry 2 software. Programmers wishing to extend or customize the Re3gistry 2 software are expected to know and understand Java as well as object oriented design principles. The understanding of HTML, JS and rest services is also required.
 https://github.com/ec-jrc/re3gistry/blob/master/documentation/developer-manual.md
 A summary of some of the technologies used to implement the software is presented below.
 
