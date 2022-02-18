@@ -3,10 +3,10 @@ https://github.com/ec-jrc/re3gistry/blob/master/documentation/administrator-manu
 
 The Re3gistry 2 is a reusable open source solution for managing and sharing "reference codes".
 
-This manual will cover the following topics:
+This administrator manual will cover the following topics:
 
     Installing and configuring the software
-    Installing and configuring "registry service front-end web application
+    Installing and configuring "registry service front-end web application"
 
 The requirements to run the software are listed below:
 
@@ -22,6 +22,7 @@ The prerequisites to follow this manual are:
     to have an instance of Apache Tomcat installed and configured to run with Java 1.8
     to have an instance of Apache Solr installed and configured
     to have PostgreSQL database server installed and configured (or an alternative relational database server)
+    to have a HTTPD server installed
 
 
 # This developer manual 
