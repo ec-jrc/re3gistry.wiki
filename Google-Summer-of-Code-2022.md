@@ -1,8 +1,6 @@
 # Install and set-up the Re3gistry 2 software
 https://github.com/ec-jrc/re3gistry/blob/master/documentation/administrator-manual.md
 
-The Re3gistry 2 is a reusable open source solution for managing and sharing "reference codes".
-
 This administrator manual will cover the following topics:
 
     Installing and configuring the software
