@@ -20,6 +20,7 @@ The prerequisites to follow this manual are:
 
 # This developer manual 
 https://github.com/ec-jrc/re3gistry/blob/master/documentation/developer-manual.md
+
 A summary of some of the technologies used to implement the software is presented below.
 
     Programming language: Java (1.8)
