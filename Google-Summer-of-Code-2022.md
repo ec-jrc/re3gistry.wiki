@@ -1,4 +1,4 @@
-# Install and set-up the Re3gistry 2 software
+# Install and set-up the Re3gistry software
 https://github.com/ec-jrc/re3gistry/blob/master/documentation/administrator-manual.md
 
 The requirements to run the software are listed below:
