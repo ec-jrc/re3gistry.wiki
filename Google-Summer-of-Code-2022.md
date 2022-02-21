@@ -1,6 +1,6 @@
 # Graphic improvements to the Re3gistry software- alternative visualisations to the reference code lists 
 
-## Description: 
+### Description: 
 
 The Re3gistry software is a reusable open-source solution for managing and sharing ‘reference codes’ through the use of persistent URIs, ensuring concepts are correctly referenced in any domain. Licensed under the EUPL, it has been developed in a context neutral way as an open-source project to be deployed or further developed by anyone in any domain. 
 
