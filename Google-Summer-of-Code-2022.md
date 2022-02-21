@@ -2,7 +2,6 @@ The Re3gistry software is a reusable open-source solution for managing and shari
 
 This year we are participating for the first time in the Google Summer of Code Program, and we propose the following project idea. Please read it through and get in touch with us by writing an email to JRC-INSPIRE-SUPPORT@ec.europa.eu
 
-Graphics improvements: alternative visualisations to display reference codes and interactive control dashboard
 
 ## Graphic improvements: alternative visualisations to the reference code lists and interactive control dashboard 
 
