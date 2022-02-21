@@ -14,33 +14,33 @@ Alternative visualisations should include:
 
  
 
-### Requirements: 
-JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
+`### Requirements: `
+`JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL `
 
-### Project length: 
-175 hours 
+`### Project length: `
+`175 hours `
 
-### Mentor: 
-Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) 
+`### Mentor: `
+`Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) `
 
-### Proposed by: 
-Re3gistry Community 
+`### Proposed by: `
+`Re3gistry Community `
 
-### Rating: 
-Medium 
+`### Rating: `
+`Medium `
 
-### Expected Outcomes 
+`### Expected Outcomes `
 
  
 
-### Test of skills: 
-Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp 
+`### Test of skills: `
+`Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp `
 
-### Other 
+`### Other `
 
-More info on: https://joinup.ec.europa.eu/collection/are3na/solution/re3gistry/about  
+`More info on: https://joinup.ec.europa.eu/collection/are3na/solution/re3gistry/about  `
 
-GitHub’s space:  https://github.com/ec-jrc/re3gistry  
+`GitHub’s space:  https://github.com/ec-jrc/re3gistry  `
 
  
 
@@ -65,7 +65,7 @@ Some counters that could be part of the dashboards could be, for example, number
 
 JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
 
-### Project length: (175 or 350 hours) 
+### Project length: 
 
 175 hours 
 
