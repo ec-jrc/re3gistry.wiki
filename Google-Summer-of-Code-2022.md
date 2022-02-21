@@ -14,21 +14,27 @@ Alternative visualisations should include:
 
  
 
-### Requirements: JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
+### Requirements: 
+JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
 
-### Project length(175 or 350 hours): 175 hours 
+### Project length: 
+175 hours 
 
-### Mentor: Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) 
+### Mentor: 
+Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) 
 
-### Proposed by: Re3gistry Community 
+### Proposed by: 
+Re3gistry Community 
 
-### Rating: Medium 
+### Rating: 
+Medium 
 
 ### Expected Outcomes 
 
  
 
-### Test of skills: Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp 
+### Test of skills: 
+Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp 
 
 ### Other 
 
