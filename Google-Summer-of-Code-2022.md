@@ -1,8 +1,6 @@
-Graphic improvements to the Re3gistry software- alternative visualisations to the reference code lists 
+# Graphic improvements to the Re3gistry software- alternative visualisations to the reference code lists 
 
- 
-
-Description: 
+## Description: 
 
 The Re3gistry software is a reusable open-source solution for managing and sharing ‘reference codes’ through the use of persistent URIs, ensuring concepts are correctly referenced in any domain. Licensed under the EUPL, it has been developed in a context neutral way as an open-source project to be deployed or further developed by anyone in any domain. 
 
@@ -16,33 +14,21 @@ And graphs (dendrograms, tree views, or any other suitable representation)
 
  
 
-Requirements: 
+Requirements: JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
 
-JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
+Project length(175 or 350 hours): 175 hours 
 
-Project length: (175 or 350 hours) 
+Mentor: Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) 
 
-175 hours 
+Proposed by: Re3gistry Community 
 
-Mentor: 
-
-Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) 
-
-Proposed by 
-
-Re3gistry Community 
-
-Rating:  
-
-Medium 
+Rating: Medium 
 
 Expected Outcomes 
 
  
 
-Test of skills: 
-
-Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp 
+Test of skills: Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp 
 
 Other 
 
