@@ -36,7 +36,7 @@ Some counters that could be part of the dashboards could be, for example, number
 
  
 
-`### Test of skills: Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp `
+`### Test of skills: `https://github.com/ec-jrc/re3gistry/blob/master/documentation/developer-manual.md`Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp `
 
 `### Other `
 
