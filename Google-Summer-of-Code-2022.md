@@ -31,8 +31,6 @@ JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro
 ### Mentors: 
 Emanuela Epure, Lorena Hernandez, Jordi Escriu 
 
-### Proposed by: Re3gistry Community 
-
 ### Rating: 
 Medium 
  
