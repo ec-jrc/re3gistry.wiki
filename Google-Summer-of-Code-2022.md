@@ -25,8 +25,8 @@ JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro
 ### Project length: 
 175 hours 
 
-### Mentor: 
-Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative)
+### Mentors: 
+Emanuela Epure, Lorena Hernandez, Jordi Escriu 
 Proposed by: Re3gistry Community 
 
 ### Rating: 
