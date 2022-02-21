@@ -8,29 +8,29 @@ The project requires to provide alternative visualisations to the "table view" t
 
 Alternative visualisations should include: 
 
-alphabetical, hierarchical, as used in https://agrovoc.fao.org/browse/agrovoc/en/index  
+* alphabetical, hierarchical, as used in https://agrovoc.fao.org/browse/agrovoc/en/index  
 
-And graphs (dendrograms, tree views, or any other suitable representation)  
-
- 
-
-Requirements: JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
-
-Project length(175 or 350 hours): 175 hours 
-
-Mentor: Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) 
-
-Proposed by: Re3gistry Community 
-
-Rating: Medium 
-
-Expected Outcomes 
+* And graphs (dendrograms, tree views, or any other suitable representation)  
 
  
 
-Test of skills: Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp 
+### Requirements: JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
 
-Other 
+### Project length(175 or 350 hours): 175 hours 
+
+### Mentor: Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) 
+
+### Proposed by: Re3gistry Community 
+
+### Rating: Medium 
+
+### Expected Outcomes 
+
+ 
+
+### Test of skills: Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp 
+
+### Other 
 
 More info on: https://joinup.ec.europa.eu/collection/are3na/solution/re3gistry/about  
 
