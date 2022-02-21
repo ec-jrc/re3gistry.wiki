@@ -1,5 +1,4 @@
-# Graphic improvements to the Re3gistry software 
-- alternative visualisations to the reference code lists AND interactive control dashboard 
+# Graphic improvements to the Re3gistry software - alternative visualisations to the reference code lists AND interactive control dashboard 
 
 ### Description: 
 
