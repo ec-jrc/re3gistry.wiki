@@ -20,21 +20,17 @@ Alternative visualisations should include:
 `### Project length: `
 `175 hours `
 
-`### Mentor: `
-`Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) `
+`### Mentor: Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) `
 
-`### Proposed by: `
-`Re3gistry Community `
+`### Proposed by: Re3gistry Community `
 
-`### Rating: `
-`Medium `
+`### Rating: Medium `
 
 `### Expected Outcomes `
 
  
 
-`### Test of skills: `
-`Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp `
+`### Test of skills: Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp `
 
 `### Other `
 
@@ -61,33 +57,21 @@ Some counters that could be part of the dashboards could be, for example, number
 
  
 
-`### Requirements: `
+`### Requirements: JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL `
 
-`JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL `
+`### Project length: 175 hours `
 
-`### Project length: `
+`### Mentor: Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) `
 
-`175 hours `
+`### Proposed by:Re3gistry Community `
 
-`### Mentor: `
-
-`Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) `
-
-`### Proposed by:`
-
-`Re3gistry Community `
-
-`### Rating:  `
-
-`medium `
+`### Rating: Medium `
 
 `### Expected Outcomes `
 
  
 
-`### Test of skills: `
-
-`Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp `
+`### Test of skills: Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp `
 
 `### Other `
 
