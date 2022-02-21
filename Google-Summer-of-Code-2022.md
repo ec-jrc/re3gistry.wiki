@@ -13,7 +13,7 @@ Alternative visualisations should include:
 
 * alphabetical, hierarchical, as used in https://agrovoc.fao.org/browse/agrovoc/en/index  
 
-* And graphs (dendrograms, tree views, or any other suitable representation)  
+* graphs (dendrograms, tree views, or any other suitable representation)  
 
 
 Develop an interactive dashboard for the re3gistry manager and authorised users within the admin space to know at a glance some statistics of the different aspects handled by the re3gistry.
