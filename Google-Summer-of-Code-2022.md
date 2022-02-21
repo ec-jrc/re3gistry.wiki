@@ -19,7 +19,8 @@ Some counters that could be part of the dashboards could be, for example, number
 
  
 
-Requirements: JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
+### Requirements: 
+JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
 
 Project length: 175 hours 
 
