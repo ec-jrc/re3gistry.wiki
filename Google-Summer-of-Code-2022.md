@@ -22,21 +22,20 @@ Some counters that could be part of the dashboards could be, for example, number
 
  
 
-### Requirements: 
+### Requirements
 JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
 
-### Project length: 
+### Project length
 175 hours 
 
-### Mentors: 
+### Mentors
 Emanuela Epure, Lorena Hernandez, Jordi Escriu 
 
 ### Rating: 
 Medium 
  
-### Test of skills: 
-Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp. Please follow the [link](https://github.com/ec-jrc/re3gistry/blob/master/documentation/developer-manual.md) for more instructions 
-
+### Test of skills
+Install the software following the steps from [GitHub](https://github.com/ec-jrc/re3gistry/blob/master/documentation/developer-manual.md) and see the content that you have added in the backend in the webapp. 
 ### Others 
 
 More info on: https://joinup.ec.europa.eu/collection/are3na/solution/re3gistry/about  
