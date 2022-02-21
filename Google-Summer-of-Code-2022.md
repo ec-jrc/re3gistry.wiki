@@ -1,34 +1,106 @@
-# Install and set-up the Re3gistry software
-https://github.com/ec-jrc/re3gistry/blob/master/documentation/administrator-manual.md
+Graphic improvements to the Re3gistry software- alternative visualisations to the reference code lists 
 
-The requirements to run the software are listed below:
+ 
 
-    Machine with 4GB of RAM
-    Apache Httpd server (or another Http server)
-    Java 1.8 – versions higher than 1.8 should not be used, and the code should be compiled and run using Java 1.81
-    Apache Tomcat 8.5 or 9.02
-    Apache Solr 8.x3
-    PostgreSQL 9.6 (the system supports other relational databases but it has been tested only on the specified one - for the list of supported database, please check this link.)
+Description: 
 
-The prerequisites to follow this manual are:
+The Re3gistry software is a reusable open-source solution for managing and sharing ‘reference codes’ through the use of persistent URIs, ensuring concepts are correctly referenced in any domain. Licensed under the EUPL, it has been developed in a context neutral way as an open-source project to be deployed or further developed by anyone in any domain. 
 
-    to have an instance of Apache Tomcat installed and configured to run with Java 1.8
-    to have an instance of Apache Solr installed and configured
-    to have PostgreSQL database server installed and configured (or an alternative relational database server)
-    to have a HTTPD server installed
+The project requires to provide alternative visualisations to the "table view" to intuitively present and browse the reference codes. 
 
+Alternative visualisations should include: 
 
-# This developer manual 
-https://github.com/ec-jrc/re3gistry/blob/master/documentation/developer-manual.md
+alphabetical, hierarchical, as used in https://agrovoc.fao.org/browse/agrovoc/en/index  
 
-A summary of some of the technologies used to implement the software is presented below.
+And graphs (dendrograms, tree views, or any other suitable representation)  
 
-    Programming language: Java (1.8)
-    Middle-ware: EclipseLink (tested with PostgreSQL)
-    Authentication: Apache Shiro
-    Front-end languages and components:
-        HTML 5
-        jQuery 3.x
-        Bootstrap 4.x
+ 
 
+Requirements: 
 
+JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
+
+Project length: (175 or 350 hours) 
+
+175 hours 
+
+Mentor: 
+
+Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) 
+
+Proposed by 
+
+Re3gistry Community 
+
+Rating:  
+
+Medium 
+
+Expected Outcomes 
+
+ 
+
+Test of skills: 
+
+Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp 
+
+Other 
+
+More info on: https://joinup.ec.europa.eu/collection/are3na/solution/re3gistry/about  
+
+GitHub’s space:  https://github.com/ec-jrc/re3gistry  
+
+ 
+
+Page Break
+ 
+
+Graphic improvements to the Re3gistry software- interactive control dashboard 
+
+  
+
+Description: 
+
+The Re3gistry software is a reusable open-source solution for managing and sharing ‘reference codes’ through the use of persistent URIs, ensuring concepts are correctly referenced in any domain. Licensed under the EUPL, it has been developed in a context neutral way as an open-source project to be deployed or further developed by anyone in any domain. 
+
+The project requires to develop an interactive dashboard for the re3gistry manager and authorised users within the admin space to know at a glance some statistics of the different aspects handled by the re3gistry. 
+
+Some counters that could be part of the dashboards could be, for example, number of registers available, items by the register, items by status (valid, retired...), number of proposals (not yet public), languages in use (available-missing translations), number of users and available groups. 
+
+ 
+
+Requirements: 
+
+JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
+
+Project length: (175 or 350 hours) 
+
+175 hours 
+
+Mentor: 
+
+Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) 
+
+Proposed by 
+
+Re3gistry Community 
+
+Rating:  
+
+medium 
+
+Expected Outcomes 
+
+ 
+
+Test of skills: 
+
+Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp 
+
+Other 
+
+More info on: https://joinup.ec.europa.eu/collection/are3na/solution/re3gistry/about  
+
+GitHub’s space:  https://github.com/ec-jrc/re3gistry  
+
+ 
