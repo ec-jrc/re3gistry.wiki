@@ -44,5 +44,7 @@ GitHub’s space:  https://github.com/ec-jrc/re3gistry
 
 OSGeo Live: https://live.osgeo.org/en/overview/re3gistry_overview.html
 
+Quick start OSGeo Live: https://live.osgeo.org/en/quickstart/re3gistry_quickstart.html
+
  
 
