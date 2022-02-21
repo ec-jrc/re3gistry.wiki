@@ -35,7 +35,7 @@ Emanuela Epure, Lorena Hernandez, Jordi Escriu
 Medium 
  
 ### Test of skills
-Install the software following the steps from [GitHub](https://github.com/ec-jrc/re3gistry/blob/master/documentation/developer-manual.md) and see the content that you have added in the backend in the webapp. 
+Install the software following the steps from [GitHub](https://github.com/ec-jrc/re3gistry/blob/master/documentation/developer-manual.md) and make a screenshot of both the management interface and webapp.
 ### Others 
 
 More info on: https://joinup.ec.europa.eu/collection/are3na/solution/re3gistry/about  
