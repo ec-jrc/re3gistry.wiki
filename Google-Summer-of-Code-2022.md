@@ -27,7 +27,8 @@ JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro
 
 ### Mentors: 
 Emanuela Epure, Lorena Hernandez, Jordi Escriu 
-Proposed by: Re3gistry Community 
+
+### Proposed by: Re3gistry Community 
 
 ### Rating: 
 Medium 
@@ -35,7 +36,7 @@ Medium
 ### Test of skills: 
 Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp. Please follow the [link](https://github.com/ec-jrc/re3gistry/blob/master/documentation/developer-manual.md) for more instructions 
 
-### Other 
+### Others 
 
 More info on: https://joinup.ec.europa.eu/collection/are3na/solution/re3gistry/about  
 
