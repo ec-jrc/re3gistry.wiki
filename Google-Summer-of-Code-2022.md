@@ -61,38 +61,38 @@ Some counters that could be part of the dashboards could be, for example, number
 
  
 
-### Requirements: 
+`### Requirements: `
 
-JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
+`JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL `
 
-### Project length: 
+`### Project length: `
 
-175 hours 
+`175 hours `
 
-### Mentor: 
+`### Mentor: `
 
-Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) 
+`Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) `
 
-### Proposed by:
+`### Proposed by:`
 
-Re3gistry Community 
+`Re3gistry Community `
 
-### Rating:  
+`### Rating:  `
 
-medium 
+`medium `
 
-### Expected Outcomes 
+`### Expected Outcomes `
 
  
 
-### Test of skills: 
+`### Test of skills: `
 
-Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp 
+`Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp `
 
-### Other 
+`### Other `
 
-More info on: https://joinup.ec.europa.eu/collection/are3na/solution/re3gistry/about  
+`More info on: https://joinup.ec.europa.eu/collection/are3na/solution/re3gistry/about  `
 
-GitHub’s space:  https://github.com/ec-jrc/re3gistry  
+`GitHub’s space:  https://github.com/ec-jrc/re3gistry  `
 
  
