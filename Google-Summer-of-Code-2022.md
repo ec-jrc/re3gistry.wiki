@@ -44,14 +44,14 @@ GitHub’s space:  https://github.com/ec-jrc/re3gistry
 
  
 
-Page Break
+
  
 
-Graphic improvements to the Re3gistry software- interactive control dashboard 
+# Graphic improvements to the Re3gistry software- interactive control dashboard 
 
   
 
-Description: 
+### Description: 
 
 The Re3gistry software is a reusable open-source solution for managing and sharing ‘reference codes’ through the use of persistent URIs, ensuring concepts are correctly referenced in any domain. Licensed under the EUPL, it has been developed in a context neutral way as an open-source project to be deployed or further developed by anyone in any domain. 
 
@@ -61,35 +61,35 @@ Some counters that could be part of the dashboards could be, for example, number
 
  
 
-Requirements: 
+### Requirements: 
 
 JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
 
-Project length: (175 or 350 hours) 
+### Project length: (175 or 350 hours) 
 
 175 hours 
 
-Mentor: 
+### Mentor: 
 
 Emanuela Epure (technical) / Lorena Hernandez – Jordi Escriu (administrative) 
 
-Proposed by 
+### Proposed by:
 
 Re3gistry Community 
 
-Rating:  
+### Rating:  
 
 medium 
 
-Expected Outcomes 
+### Expected Outcomes 
 
  
 
-Test of skills: 
+### Test of skills: 
 
 Install the software following the steps from GitHub and see the content that you have added in the backend in the webapp 
 
-Other 
+### Other 
 
 More info on: https://joinup.ec.europa.eu/collection/are3na/solution/re3gistry/about  
 
