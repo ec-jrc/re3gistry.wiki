@@ -26,8 +26,8 @@ Counters should allow drilling down to specific details.
 The dashboard should be able to export customised PDF reports.
 
 ### The expected outcomes are:
-- code and libraries used containing the improvements object of the call to be shared in the form of "GitHub project" hosted in the [GitHub Re3gistry repository](https://github.com/ec-jrc/re3gistry/projects?type=beta) [1].
-- [documentation](https://github.com/ec-jrc/re3gistry/tree/master/documentation) on the new features for users, administrators and developers through pull requests 
+- code and libraries used containing the improvements object of the call to be shared in the form of "GitHub project" hosted in the [GitHub Re3gistry repository](https://github.com/ec-jrc/re3gistry/projects?type=beta);
+- [documentation](https://github.com/ec-jrc/re3gistry/tree/master/documentation) on the new features for users, administrators and developers through pull requests.
 
 ### Requirements
 JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
