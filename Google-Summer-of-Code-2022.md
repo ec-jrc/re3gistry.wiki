@@ -36,15 +36,16 @@ JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro
 175 hours 
 
 ### Mentors
-Emanuela Epure, Lorena Hernandez, Jordi Escriu 
+Oscar Martinez, Antonio Rotundo, Emanuela Epure and Lorena Hernandez 
 
 ### Rating
 Medium 
  
 ### Test of skills
-Install the software following the steps from [GitHub](https://github.com/ec-jrc/re3gistry/blob/master/documentation/developer-manual.md) and make a screenshot of both the management interface and webapp.
-Than go the registry manager dashboard and add a new tab "Reports" after "Data export" tab .
-Once created, insert a sample d3 data visualisation from https://observablehq.com/@d3/gallery 
+1. Install the software following the steps from GitHub
+2. Then go the "registry manager dashboard" and add a new tab named "Reports" - right after the "Data export" tab .
+3. Once created, insert a sample d3 data visualisation from https://observablehq.com/@d3/gallery
+4. Make a screenshot of the updated management interfacey 
 
 ### More info
 
