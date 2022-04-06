@@ -43,6 +43,8 @@ Medium
  
 ### Test of skills
 Install the software following the steps from [GitHub](https://github.com/ec-jrc/re3gistry/blob/master/documentation/developer-manual.md) and make a screenshot of both the management interface and webapp.
+Than go the registry manager dashboard and add a new tab "Reports" after "Data export" tab .
+Once created, insert a sample d3 data visualisation from https://observablehq.com/@d3/gallery 
 
 ### More info
 
