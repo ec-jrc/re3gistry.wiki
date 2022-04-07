@@ -1,4 +1,4 @@
-The Re3gistry software is a reusable open-source solution for managing and sharing 'reference codes' through the use of persistent URIs, ensuring concepts are correctly referenced in any domain. Licensed under the EUPL, it has been developed in a context neutral way as an open-source project to be deployed or further developed by anyone in any domain.
+The Re3gistry software is a reusable open-source solution for managing and sharing 'reference codes' through the use of persistent URIs, ensuring concepts are correctly referenced in any knowledge domain and/or by any software application. Licensed under the EUPL, it has been developed in a context-neutral way as an open-source project to be deployed or further evolved by anyone regardless of their field of knowledge.
 
 This year we are participating for the first time in the Google Summer of Code Program, and we propose the following project idea. Please read it through and get in touch with us by writing an email to JRC-INSPIRE-SUPPORT@ec.europa.eu
 
@@ -42,10 +42,10 @@ Oscar Martinez, Antonio Rotundo, Emanuela Epure and Lorena Hernandez
 Medium 
  
 ### Test of skills
-1. Install the software following the steps from GitHub
-2. Then go the "registry manager dashboard" and add a new tab named "Reports" - right after the "Data export" tab .
-3. Once created, insert a sample d3 data visualisation from https://observablehq.com/@d3/gallery
-4. Make a screenshot of the updated management interfacey 
+1. Install the software following the steps from GitHub.
+2. After that, go the "registry manager dashboard" and add a new tab named "Reports" - right after the "Data export" tab.
+3. Once created, insert a sample d3 data visualisation from https://observablehq.com/@d3/gallery.
+4. Make a screenshot of the updated management interface. 
 
 ### More info
 
