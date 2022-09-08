@@ -1,9 +1,8 @@
-The Re3gistry 2 is a reusable open source solution for managing and sharing "reference codes".
+![Re3gistry logo](https://github.com/ec-jrc/re3gistry/blob/master/documentation/images/logo.png)
 
-It provides a consistent central access point where labels and descriptions for reference codes can be easily browsed by humans and retrieved by machines.
+The Re3gistry software is a reusable open-source solution for **managing and sharing ‘reference codes’** through persistent URIs, ensuring that concepts are unambiguously referenced in any domain.
 
-Reference codes are exchanged between applications to uniquely reference some ‘thing’. They can be used to define sets of permissible values for a data field or to provide a reference or context for the data being exchanged. Examples are enumerations, controlled vocabularies, taxonomies, thesauri or, simply, ‘lists of things’.
+> Reference codes can be sets of permissible values for a data field or to provide a reference or context for the data being exchanged between applications. Examples of reference codes are enumerations, controlled vocabularies, taxonomies, thesauri or, simply, ‘lists of things’.
 
-The Re3gistry 2 supports organisations in managing and updating reference codes in a consistent way.
-
-The Re3gistry software version numbers comply with the Semantic Versioning Specification 2.0.0.
+Licensed under the **[EUPL](http://ec.europa.eu/idabc/eupl.html)**, Re3gistry is an open-source project that can be deployed and further developed by contributors from any sector, check out the Re3gistry Governance and contribution guidelines below.
+A copy of the license is available in the repository's [LICENSE](https://github.com/ec-jrc/re3gistry/blob/master/LICENSE) file.
