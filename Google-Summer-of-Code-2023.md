@@ -9,9 +9,10 @@ This year we are participating for the first time in the Google Summer of Code P
 
 The project requires enhancing the graphical representations of several elements: 
 
-1) Providing alternative visualisations to the current "table view". These will allow displaying and browsing the reference codes intuitively. Alternative visualisations should include:
+1) Providing alternative visualisations to the current "table view" or "hierarchical view". 
+Extend a generic visualisation solution, analysing different options to see what would be the most suitable to navigate through the registry records and implement it. Some of these options could be: 
 
-* alphabetical, hierarchical, as used in https://agrovoc.fao.org/browse/agrovoc/en/index  
+* alphabetical, cards or tiles, as used in https://agrovoc.fao.org/browse/agrovoc/en/index  
 
 * graphs (dendrograms, tree views, or any other suitable representation)  
 
@@ -36,7 +37,7 @@ JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro
 175 hours 
 
 ### Mentors
-Oscar Martinez, Antonio Rotundo, Emanuela Epure and Lorena Hernandez 
+
 
 ### Rating
 Medium 
