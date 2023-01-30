@@ -31,7 +31,7 @@ The dashboard should be able to export customised PDF reports.
 - [documentation](https://github.com/ec-jrc/re3gistry/tree/master/documentation) on the new features for users, administrators and developers through pull requests.
 
 ### Requirements
-JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL 
+JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro, Apache SOLR, PostgreSQL, Docker
 
 ### Project length
 175 hours 
