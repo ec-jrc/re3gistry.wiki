@@ -37,6 +37,7 @@ JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro
 175 hours 
 
 ### Mentors
+Oriol Ruscalleda, Unai Barrigon, Jordi Escriu and Lorena Hernandez
 
 
 ### Rating
