@@ -1,6 +1,6 @@
 The Re3gistry software is a reusable open-source solution for managing and sharing 'reference codes' through the use of persistent URIs, ensuring concepts are correctly referenced in any knowledge domain and/or by any software application. Licensed under the EUPL, it has been developed in a context-neutral way as an open-source project to be deployed or further evolved by anyone regardless of their field of knowledge.
 
-This year we are participating in the Google Summer of Code Program, and we propose the following project idea. Please read it through and get in touch with us by writing an email to JRC-INSPIRE-SUPPORT@ec.europa.eu
+This year we are participating in the Google Summer of Code Program, and we propose the following project idea. Please read it through and get in touch with us by posting in the following [GitHub discussion](https://github.com/ec-jrc/re3gistry/discussions/251).
 
 
 ## Graphic improvements: alternative visualisations to the reference code lists and interactive control dashboard 
@@ -37,8 +37,9 @@ JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro
 175 hours 
 
 ### Mentors
-Oriol Ruscalleda, Unai Barrigon, Jordi Escriu and Lorena Hernandez
+Oriol Ruscalleda and Unai Barrigon. 
 
+The activity is supported by the European Commission Joint Research Centre (Contacts: Jordi Escriu and Lorena Hernandez).
 
 ### Rating
 Medium 
