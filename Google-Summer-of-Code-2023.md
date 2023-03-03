@@ -37,7 +37,7 @@ JAVA, EclipseLink, HTML 5, jQuery, Bootstrap, D3.js, Apache Tomcat, Apache Shiro
 175 hours 
 
 ### Mentors
-[Oriol Ruscalleda](oruscalleda@bilbomatica.es) and Unai Barrigon. 
+Oriol Ruscalleda (oruscalleda@bilbomatica.es) and Unai Barrigon (ubarrigon@bilbomatica.es).
 
 The activity is supported by the European Commission Joint Research Centre (Contacts: Jordi Escriu and Lorena Hernandez).
 
